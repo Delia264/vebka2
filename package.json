@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "keywords": [],
   "author": "",
@@ -13,5 +14,10 @@
   "dependencies": {
     "better-sqlite3": "^12.6.2",
     "sqlite3": "^5.1.7"
+  },
+  "overrides": {
+    "glob": "^10.3.10",
+    "tar": "^7.0.0"
   }
 }
+
